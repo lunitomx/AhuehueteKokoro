@@ -25,11 +25,16 @@ comercial.
 
 ## Vocabulario
 
+Esta es la unica tabla de vocabulario de Kokoro. CLAUDE.md y AGENTS.md la
+citan; si hace falta una sustitucion nueva, se agrega aqui.
+
 | Evita | Usa |
 | --- | --- |
 | Precio | Inversion |
 | Producto | Creacion |
 | Cliente | Invitado / Persona |
+| Comprar | Adquirir / Elegir |
+| Barato | Accesible |
 | Vender | Compartir / Invitar |
 | Problema | Oportunidad / Reto |
 | Gratis | Cortesia / De regalo |

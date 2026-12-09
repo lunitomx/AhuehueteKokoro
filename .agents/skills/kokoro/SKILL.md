@@ -23,7 +23,7 @@ bash "$(dirname "<this SKILL.md>")/preflight.sh"
 ```
 
 - **Exit 0** → the first line of stdout is the package root. Use it.
-- **Exit 1** → **STOP. Do not answer the request.** This `SKILL.md` was
+- **Exit 1** → Stop here and do not answer the request. This `SKILL.md` was
   installed without the Kokoro package, and copying this file alone is
   **not a valid installation**. Show the user the guard message, which names the
   supported command:
