@@ -5,13 +5,24 @@
 
 ## How to Use
 
-In an orchestrator skill, after delegating to a sub-skill, apply the relevant
-gate(s) before proceeding to the next phase. Example:
+Apply a gate between phases only where a miss costs money, exposes data,
+reaches a client or feeds a decision: the Evidence Gates, the Living Learning
+Gates, and the orchestrator-contract gates such as `GATE-NO-SENSITIVE-DATA`
+and `GATE-PROMISE-TRUE` (`kokoro-orchestrator-contract.md`).
+
+Format and completeness gates (GATE-ARTIFACT-EXISTS, GATE-FORMAT-VALID,
+GATE-CONTENT-COMPLETE, GATE-NO-PLACEHOLDERS) run once, at the end of the run,
+not after every sub-skill. Exception: when the next phase reads a file, check
+that file before the next phase starts (ej. `/kokoro-diagnose` checks
+`anclas.md` before the ranking reads it). Example:
 
 ```
-### After sub-skill completes:
-Apply: GATE-ARTIFACT-EXISTS, GATE-CONTENT-COMPLETE
-If any gate fails → STOP, report which gate failed and why.
+### Between phases (risk gates only):
+Apply: GATE-PROMISE-TRUE before writing copy
+If it fails → stop, report which gate failed and why.
+
+### At the end of the run:
+Apply: GATE-FORMAT-VALID, GATE-CONTENT-COMPLETE, GATE-NO-PLACEHOLDERS
 ```
 
 ## Gates
@@ -276,12 +287,14 @@ qualified appointment: Partial, and B leads downstream.
 
 ## Composing Gates
 
-Orchestrators typically apply gates in this order:
+At the end of a run, orchestrators check the output in this order:
 
 1. GATE-ARTIFACT-EXISTS (did it produce anything?)
 2. GATE-FORMAT-VALID (is it structured correctly?)
 3. GATE-CONTENT-COMPLETE (is it actually filled in?)
 4. GATE-NO-PLACEHOLDERS (is it truly done?)
+
+Between phases, run only the risk gates listed in "How to Use".
 
 Additional gates for specific scenarios:
 

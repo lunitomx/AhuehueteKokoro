@@ -165,7 +165,7 @@ Presenta los publicos al usuario para validacion antes de generar.
 | Tarjeta de presentacion (frente + reverso) | Material impreso de contacto |
 | Post individual | Publicacion organica en redes |
 
-**Estilo visual — preguntar SIEMPRE:**
+**Estilo visual — pregunta antes de generar:**
 
 > "¿Como imaginas el estilo? Tengo tres caminos:
 > 1. **Con diseño** — fondo de color de marca con patrones y textura
@@ -174,7 +174,7 @@ Presenta los publicos al usuario para validacion antes de generar.
 >
 > ¿Cual va mejor con lo que quieres comunicar?"
 
-NUNCA generar fondo blanco plano sin preguntar. El resultado se ve "sin
+No generes fondo blanco plano sin preguntar: el resultado se ve "sin
 diseño" y el usuario lo rechazara.
 
 Consulta `kokoro-creative-gemini.md` seccion "Estilo Visual" para las
@@ -406,10 +406,10 @@ Si no hay invitado resuelto (backward compatible), omitir este paso.
 - Nunca uses "descuento" — usa "condiciones especiales"
 - No uses emojis excesivos ni tono de "influencer"
 - Responde en el idioma del usuario
-- IMPORTANTE: Siempre generar los 3 tamanos — no dejar incompleto
-- IMPORTANTE: Abrir las imagenes para que el usuario las revise
-- IMPORTANTE: Guardar los JSON siempre (son la salida manual de respaldo)
-- IMPORTANTE: La regla de logo MANDATORY es critica — sin ella el modelo
+- Generar los 3 tamanos — no dejar incompleto
+- Abrir las imagenes para que el usuario las revise
+- Guardar los JSON (son la salida manual de respaldo)
+- Mantener la regla de logo MANDATORY del prompt de Gemini — sin ella el modelo
   reinterpreta el logo en vez de copiarlo
 - Complemento natural de `/kokoro-ads` — creative genera la imagen, ads
   genera el copy

@@ -55,15 +55,17 @@ correspondiente al tipo de campana del invitado:
 
 | Tipo de campana | Knowledge file | Lectura |
 |-----------------|----------------|---------|
-| Cuenta general | `google-ads/Optimisaciones_Google_Ads.md` | Siempre |
-| Ritmo de revision | `google-ads/Service_Based_Checklist.md` | Siempre (define frecuencias) |
+| Cuenta general | `google-ads/Optimisaciones_Google_Ads.md` | Si la pregunta es de toda la cuenta |
+| Ritmo de revision | `google-ads/Service_Based_Checklist.md` | Si la pregunta es de frecuencias de revision |
 | Busqueda (Search) | `google-ads/Optimisa_Tus_Campanas_Busqueda.md` | Si trabaja Search |
 | Keywords + Bidding | `google-ads/Keyword_Targeting_Search_Term_Audits_Bidding_DETAILED.md` | Si trabaja Search/Shopping |
 | Display | `google-ads/Optimise_Your_Display_Campaigns_DETAILED.md` | Si trabaja Display |
 | Performance Max | `google-ads/Optimiza_Tus_Campanas_Performance_Max.md` | Si trabaja PMax |
 
-**Regla:** Lee SIEMPRE el de cuenta general + el checklist de ritmo + el especifico del tipo de campana.
-Si el invitado trabaja multiples tipos, lee todos los relevantes.
+**Regla:** Lee la guia del tipo de campana que se trabaja. Abre la de cuenta
+general y el checklist de ritmo cuando la pregunta es de toda la cuenta o de
+frecuencias de revision. Si el invitado trabaja varios tipos, lee la de cada uno.
+Ej.: "¿por que mi PMax gasta y no convierte?" pide la guia de PMax, no las tres.
 
 ### MCP google-ads — Superficie verificada
 
