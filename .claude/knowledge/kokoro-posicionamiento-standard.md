@@ -1,6 +1,6 @@
-# Estándar de Artículos SEO — Kokoro
+# Estándar de Posicionamiento en Google (SEO) — Kokoro
 
-Conocimiento de apoyo para `/kokoro-seo-articulo`. Trae la plantilla del
+Conocimiento de apoyo para `/kokoro-posicionamiento`. Trae la plantilla del
 brief, los chequeos de datos, la lista de frases prohibidas y la rutina de
 auditoría del blog.
 

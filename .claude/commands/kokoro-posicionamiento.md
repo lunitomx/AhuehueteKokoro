@@ -1,4 +1,4 @@
-# /kokoro-seo-articulo — Artículos SEO en 4 Pasos, con Brief Aprobado
+# /kokoro-posicionamiento — Posicionamiento en Google (SEO): Artículos en 4 Pasos
 
 > Fase 3 — Germinar
 > Territorio: mensaje y canal_organico
@@ -7,6 +7,9 @@
 > crece rápido y no echa raíz."
 
 ## Contexto
+
+Es el comando de SEO de Kokoro: posicionamiento orgánico en Google, no
+posicionamiento de marca (para eso está `/kokoro-luxury`).
 
 Este comando escribe artículos de blog para SEO en 4 pasos, nunca en un solo
 prompt. Un artículo hecho de una sola vez suele salir con 3 fallas:
@@ -26,7 +29,7 @@ También tiene un modo de **auditoría del blog existente**: encuentra pares de
 artículos que se pelean la misma búsqueda y artículos de temas que el
 negocio no ofrece.
 
-Lee el archivo de conocimiento `kokoro-seo-articulo-standard.md`: trae la
+Lee el archivo de conocimiento `kokoro-posicionamiento-standard.md`: trae la
 plantilla del brief, la lista de frases prohibidas, los chequeos de datos y
 la rutina de auditoría.
 

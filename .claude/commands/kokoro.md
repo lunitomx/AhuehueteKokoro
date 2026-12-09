@@ -139,7 +139,7 @@ o de una correccion que Kokoro debe recordar, deriva a la memoria viva:
 | "¿de donde sale este dato?", "¿este testimonio es real?" | `/kokoro-grounding-review` |
 | "¿esto suena a Kokoro?", "suena a IA", "revisa el tono" | `/kokoro-voice-review` |
 | "aprende de esta correccion", "recuerda esto para la proxima" | `/kokoro-learn` |
-| "escribe un articulo de blog", "articulo SEO", "revisa mi blog" | `/kokoro-seo-articulo` |
+| "SEO", "posicionarme en Google", "articulo de blog", "revisa mi blog" | `/kokoro-posicionamiento` |
 
 Reglas de esta ruta:
 
