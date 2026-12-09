@@ -245,6 +245,7 @@ Un buen negocio camina **desde** la rentabilidad, no **hacia** la rentabilidad. 
 | `/kokoro-iterate` | Iteración creativa, una variable a la vez | Cuando una pieza destaca y quieres su siguiente versión |
 | `/kokoro-grounding-review` | ¿Lo que afirma el copy tiene fuente? | Antes de revisar o pautar un copy con cifras o testimonios |
 | `/kokoro-voice-review` | ¿El copy suena a la voz de la marca? | Después de la revisión de fuentes y de creativo |
+| `/kokoro-seo-articulo` | Artículos SEO en 4 pasos: brief aprobado, escritura por sección, revisión de datos | Cuando quieres un artículo de blog que no choque con tu propio sitio, o auditar tu blog |
 
 ### Fase 4 — Cosechar
 
