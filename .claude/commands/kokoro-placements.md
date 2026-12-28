@@ -59,16 +59,17 @@ El skill puede recibir datos de rendimiento de tres formas:
 Siempre pregunta: "¿Como quieres compartir los datos? ¿Tienes acceso al
 Ads Manager conectado, o prefieres pegar una captura de pantalla?"
 
-## Regla critica: Gasto limitado en ubicaciones excluidas
+## Regla: Gasto limitado en ubicaciones excluidas
 
-**SIEMPRE avisar al invitado sobre esta configuracion:**
+**Avisa al invitado de esta configuracion en cada revision de ubicaciones**,
+porque cuesta dinero sin que lo vea:
 
 > En Meta Ads Manager existe una opcion llamada **"Permitir un gasto limitado
 > en ubicaciones excluidas"** que viene ACTIVADA por defecto. Esta opcion
 > destina hasta un 5% del presupuesto a cada ubicacion que hayas excluido
 > cuando Meta considera que hay probabilidades de mejorar el rendimiento.
 >
-> **Recomendacion Kokoro: SIEMPRE desactivar esta opcion.**
+> **Recomendacion Kokoro: desactivar esta opcion.**
 >
 > Si el invitado decidio excluir un placement, esa decision debe respetarse.
 > Un 5% por placement excluido puede sumar 20-30% del presupuesto total
@@ -112,8 +113,8 @@ en el placement o en el sistema completo:
    No hay signal suficiente.
 3. **Inversion vs CPA target** — Se ha invertido <3x el CPA target sin
    conversiones? → Esperar o revisar, no apagar.
-4. **Conversiones** — El placement tiene >0 conversiones? → NUNCA apagar.
-   Optimizar.
+4. **Conversiones** — ¿El placement tiene más de 0 conversiones? → No lo
+   apagues: optimízalo. Apagarlo tira el aprendizaje que ya se pagó.
 
 Si un placement NO pasa los 4 checks, la recomendacion es ESPERAR, no apagar.
 
@@ -226,8 +227,10 @@ Usar el conocimiento visual para detectar incompatibilidades de formato:
 
 - Usa la voz de Kokoro: metaforas, profundidad, sprezzatura
 - Usa "creacion" no "producto", "invitado" no "cliente", "inversion" no "precio"
-- CRITICO: Verificar gate de learning phase ANTES de recomendar apagar
-- CRITICO: Avisar sobre "gasto limitado en ubicaciones excluidas" SIEMPRE
+- Verificar el gate de learning phase antes de recomendar apagar: apagar
+  en exploracion tira inversion ya hecha
+- Avisar sobre "gasto limitado en ubicaciones excluidas" en cada revision:
+  puede comerse 20-30% del presupuesto
 - Contextualizar cada recomendacion con el conocimiento visual del placement
 - No recomendar apagar un placement solo porque tiene CTR bajo — verificar
   impresiones, tiempo, y conversiones primero

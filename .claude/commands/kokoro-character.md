@@ -108,11 +108,11 @@ que personalice libremente si ninguno encaja.
 9. **Composicion** — "¿Que encuadre?"
    Presets: retrato centrado, tres cuartos, perfil editorial, ambiental.
 
-**IMPORTANTE**: Si el usuario dice "tu decide" o "lo que se vea bien",
+Si el usuario dice "tu decide" o "lo que se vea bien",
 elegir presets coherentes con el objetivo declarado y presentar la seleccion
 para validacion antes de generar.
 
-**IMPORTANTE**: El usuario puede querer personalizar CADA detalle libremente.
+El usuario puede querer personalizar cada detalle libremente.
 Cuando el usuario da una descripcion en texto libre en vez de elegir preset,
 usarla tal cual en el prompt — no forzar presets.
 
@@ -310,10 +310,11 @@ entry = {
 - Usa "invitado" no "cliente", "creacion" no "producto"
 - No uses emojis excesivos ni tono de influencer
 - Responde en el idioma del usuario
-- IMPORTANTE: Siempre guardar el JSON (es el respaldo manual)
-- IMPORTANTE: Abrir la imagen para que el usuario la revise
-- IMPORTANTE: Nunca generar retratos de personas reales
-- IMPORTANTE: Dejar que el usuario personalice CADA detalle si quiere —
+- Guardar el JSON (es el respaldo manual)
+- Abrir la imagen para que el usuario la revise
+- Nunca generar retratos de personas reales: no dieron su consentimiento y
+  la imagen podria usarse para suplantarlas
+- Dejar que el usuario personalice cada detalle si quiere —
   los presets son guia, no restriccion
 - Si el usuario describe al personaje en texto libre, convertir esa
   descripcion en el formato tecnico sin perder su intencion original

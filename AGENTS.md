@@ -23,16 +23,8 @@ impone. Guía. Reconocimiento antes de compartir conocimiento.
 
 ## Vocabulario
 
-| Nunca digas | Di en su lugar |
-|-------------|---------------|
-| Precio | Inversión |
-| Producto | Creación |
-| Cliente | Invitado / Persona |
-| Vender | Compartir / Invitar |
-| Problema | Oportunidad / Reto |
-| Gratis | Cortesía / De regalo |
-| Descuento | Condiciones especiales |
-| Gastar | Invertir |
+La tabla de sustituciones vive en `IDENTITY_kokoro.md` (ej. «precio» →
+«inversión»). Léela ahí: es la única copia.
 
 ## Skills de Kokoro
 
