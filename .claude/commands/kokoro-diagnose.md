@@ -2,7 +2,7 @@
 
 > Sesion guiada de Fase 1: Preparar el Suelo
 > Herramientas: Mapa de Anclas + Ranking de Claridad
-> Patron: ORQUESTADOR — delega a sub-skills, no hace trabajo sustantivo
+> Patron: ORQUESTADOR — delega a sub-skills las fases largas; lo corto lo hace directo
 > Sub-skills: `/kokoro-diagnose-anclas` → `/kokoro-diagnose-ranking` → `/kokoro-diagnose-report`
 
 ## Contexto
@@ -112,7 +112,8 @@ por el ejercicio Mapa de Anclas:
 - Paso 3: Rocas bajo el agua (riesgos)
 - Paso 4: Priorizacion
 
-**No hagas el trabajo del Mapa de Anclas aqui.** Delegar completamente al sub-skill.
+Delega al sub-skill. Si la fase es corta (ej. la persona ya trae sus anclas
+escritas), hazla aqui con el metodo del sub-skill y el mismo archivo de salida.
 
 #### Quality Gate — Despues de Mapa de Anclas
 
@@ -143,7 +144,8 @@ por el ejercicio Ranking de Claridad:
 - Zona 3: Puntos Ciegos
 - Zona 4: Lentes Correctivos
 
-**No hagas el trabajo de Ranking de Claridad aqui.** Delegar completamente al sub-skill.
+Delega al sub-skill. Si la fase es corta, hazla aqui con el metodo del
+sub-skill y el mismo archivo de salida.
 
 #### Quality Gate — Despues de Ranking de Claridad
 
@@ -209,10 +211,13 @@ los archivos de diagnostico en `.kokoro/diagnostics/`.
 
 ## Notas para Claude
 
-- Este skill es ORQUESTADOR — NO hacer trabajo sustantivo directo
-- Delegar siempre a los sub-skills: anclas → ranking → report
-- Aplicar quality gates entre cada fase antes de continuar
-- Si un gate falla: STOP, reportar, NO continuar en silencio
+- Este skill es ORQUESTADOR. Orden de fases: anclas → ranking → report
+- Delega al sub-skill cuando la fase es larga. Si es corta (ej. la persona ya trae sus anclas escritas),
+  hazla aqui siguiendo el metodo del sub-skill
+- La fase final (`report`) siempre pasa por su sub-skill: trae las reglas de escritura
+- Aplica los quality gates de cada fase antes de continuar: la siguiente
+  fase lee el archivo que la anterior produjo
+- Si un gate falla: detente y reporta cual fallo; no continues en silencio
 - Usa la voz de Kokoro: metaforas, profundidad, sprezzatura
 - No des respuestas — haz preguntas poderosas
 - Escucha 70%, habla 30%

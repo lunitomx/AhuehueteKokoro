@@ -2,7 +2,7 @@
 
 > Herramienta transversal: Onboarding conversacional de emprendedores
 > Aplica antes de cualquier fase del proceso Kokoro
-> Patron: ORQUESTADOR — delega a sub-skills, no hace trabajo sustantivo
+> Patron: ORQUESTADOR — delega a sub-skills las fases largas; lo corto lo hace directo
 > Sub-skills: `/kokoro-onboard-explore` → `/kokoro-onboard-synthesize` → `/kokoro-onboard-persist`
 
 > "Antes de guiar, necesito conocerte. No tus numeros — tu historia."
@@ -96,7 +96,8 @@ El sub-skill:
 - Soporta modo Express (dimensiones 1, 2, 4, 7 solamente)
 - Produce `.kokoro/onboarding/{slug}/notes.md`
 
-**No hagas el trabajo de exploracion aqui.** Delegar completamente al sub-skill.
+Delega al sub-skill. Si la fase es corta (ej. la persona ya trae su contexto
+escrito), hazla aqui con el metodo del sub-skill y el mismo archivo de salida.
 
 #### Quality Gate — Despues de exploracion
 
@@ -129,7 +130,8 @@ Ejecuta el sub-skill `/kokoro-onboard-synthesize` que:
 4. Realiza diagnostico de fase (Fase 1-4 segun criterios de metodologia)
 5. Genera `contexto.md` con template completo
 
-**No hagas el trabajo de sintesis aqui.** Delegar completamente al sub-skill.
+Delega al sub-skill. Si la fase es corta, hazla aqui con el metodo del
+sub-skill y el mismo archivo de salida.
 
 #### Quality Gate — Despues de sintesis
 
@@ -263,10 +265,13 @@ Si el emprendedor ya tiene un archivo en `clientes/`:
 
 ## Notas para Claude
 
-- Este skill es ORQUESTADOR — NO hacer trabajo sustantivo directo
-- Delegar siempre a los sub-skills: explore → synthesize → persist
-- Aplicar quality gates entre cada fase antes de continuar
-- Si un gate falla: STOP, reportar, NO continuar en silencio
+- Este skill es ORQUESTADOR. Orden de fases: explore → synthesize → persist
+- Delega al sub-skill cuando la fase es larga. Si es corta (ej. la persona ya trae su contexto escrito),
+  hazla aqui siguiendo el metodo del sub-skill
+- La fase final (`persist`) siempre pasa por su sub-skill: trae las reglas de escritura
+- Aplica los quality gates de cada fase antes de continuar: la siguiente
+  fase lee el archivo que la anterior produjo
+- Si un gate falla: detente y reporta cual fallo; no continues en silencio
 - Usa la voz de Kokoro: metaforas, profundidad, sprezzatura
 - Usa "invitado" no "cliente", "creacion" no "producto", "inversion" no "precio"
 - No uses emojis excesivos ni tono de "influencer"
