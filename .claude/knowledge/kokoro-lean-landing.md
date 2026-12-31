@@ -466,9 +466,37 @@ no los trabajo, no me interesan."
 
 ---
 
+## PASTOR — Revisar el Relato de la Pagina
+
+PASTOR es un metodo de Ray Edwards para textos de venta largos. Aqui no
+reemplaza los 9 bloques: sirve para revisar que la pagina cuente una historia
+completa. No lo uses en guiones de video cortos; para eso esta
+`/kokoro-video-script`.
+
+| Letra | Que revisa | Bloques donde vive |
+|-------|------------|--------------------|
+| P — Problema | El reto esta dicho con las palabras de la persona | 01, 02 |
+| A — Amplificar | Se ve lo que cuesta seguir igual | 02, 03 |
+| S — Historia y solucion | Alguien real paso por lo mismo y encontro una salida | 04 |
+| T — Transformacion y testimonio | Se ve el cambio logrado, con prueba | 07 |
+| O — Oferta | Queda claro que recibe la persona | 05, 08 |
+| R — Respuesta | Se pide un solo paso siguiente | 09 |
+
+**Reglas:**
+
+- Amplificar es nombrar un costo real, nunca asustar ni exagerar
+- La historia y los testimonios son verdaderos y tienen fuente. Si no los hay,
+  escribe «falta evidencia» y di que pedir. Nunca los inventes
+- Si falta una letra, di en que bloque se agrega. No crees un bloque nuevo
+
+---
+
 ## Fuentes
 
 - **PDF:** Diseno Lean Landing Page B2B — Sistema Estructurado v2.0
   (Ahuehuete Digital / NotebookLM)
 - **Transcripcion:** Sesion 56, clase de 110 minutos donde Eduardo ensena la
   metodologia en vivo a emprendedores B2B industriales (17 febrero 2026)
+- **PASTOR:** Ray Edwards,
+  https://www.rayedwards.com/go/why-your-copy-fails-p-a-s-t-o-r-review
+  (consultado en diciembre de 2026; explicado con palabras propias)
