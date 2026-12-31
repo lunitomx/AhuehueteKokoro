@@ -75,6 +75,20 @@ Buenos chismecitos de referencia:
 - "En verano, tu hijo tiene mas tiempo libre. Que le esta dejando ese tiempo?"
 - "Ves potencial en tu hijo, pero sientes que el todavia no lo ve."
 
+## Emocion y gancho
+
+Un guion correcto pero plano no se entrega. Antes de mostrarlo, revisa:
+
+| Pieza | Falla | Pasa |
+|-------|-------|------|
+| Gancho (0-3 s) | «Descubre tu lectura anual.» | «Si conoces a alguien que hoy dijo que si a todo, abrazalo.» |
+| Emocion | No se puede nombrar | Nombrada y vivida por un personaje |
+| Cierre | «Ese borrador sigue ahi.» | «Puedes seguir bajando, o dar clic a este anuncio.» |
+| Compartir | No hay a quien mandarlo | «Mandaselo a quien...», por signo, «abraza a tu...», humor cotidiano |
+
+La evidencia se exige a promesas, cifras y datos. La escena y el personaje
+pueden ser inventados si no se presentan como testimonio.
+
 ## ELF
 
 ELF define la accion primaria:
@@ -147,9 +161,13 @@ Lectura estrategica:
 - ELF:
 - No debe sonar a:
 
-Hook / Atencion:
+Hook / Atencion (0-3 s):
+
+Algo que contar:
 
 Interes:
+
+Inercia:
 
 Deseo:
 

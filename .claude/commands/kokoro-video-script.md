@@ -45,6 +45,21 @@ Si el usuario acepta, continua. Si no, escucha y refleja.
 - Mantener AIDA + H.I.S.T.O.R.Y. como andamio interno; no etiquetar el output
   final como si fuera clase teorica.
 
+## Antes de escribir — obligatorio
+
+No escribas el guion hasta tener estas piezas. Toma del contexto lo que exista
+y marca como supuesto lo que propongas tu.
+
+1. Fuerzas: detonante, empuje, atraccion, inercia y friccion.
+2. Una emocion nombrada (ej. ternura, alivio, orgullo).
+3. Un personaje con una escena concreta.
+4. Raiz cultural, solo si la pieza es de temporada o tradicion: el origen,
+   verificado en la fuente original. Sin fuente, di «Sin confirmar» y no lo
+   afirmes en el guion.
+5. Tres ganchos escritos palabra por palabra, cada uno con una voz (ej.
+   cuentacuentos, espejo familiar, juego) y un deseo de Reiss distintos.
+   La persona elige uno o prueba los tres.
+
 ## Input minimo
 
 Extrae del contexto lo que exista. Pregunta solo lo que bloquee el angulo.
@@ -130,17 +145,26 @@ Lectura estrategica:
 - ELF: {accion}
 - No debe sonar a: {riesgo}
 
-Hook / Atencion:
-{texto hablado breve}
+Hook / Atencion (0-3 s):
+{frase literal que interrumpe y donde la persona se reconoce}
+
+Algo que contar:
+{numero, signo, dias o dato; si es un hecho, con fuente}
 
 Interes:
 {espejo + historia + transicion}
+
+Inercia:
+{por que seguir igual tambien cuesta, sin culpar}
 
 Deseo:
 {oferta como consecuencia natural + resultado}
 
 Accion:
-{CTA especifico segun ELF}
+{CTA especifico segun ELF, con un gesto concreto}
+
+Ilustraciones:
+{nuevas para este guion, pensadas para animar}
 
 Placeholders abiertos:
 - [NOMBRE DEL EVENTO]
@@ -163,6 +187,12 @@ Solo despues de aprobacion, entrega:
 - CTA final.
 - Duracion sugerida.
 - Handoff a `/kokoro-creative` o `/kokoro-ads` si aplica.
+
+## Prueba de las tres voces
+
+Si se prueban los tres ganchos: un mensaje prellenado distinto por voz, mensajes
+recibidos en 7 dias como metrica y la regla de decision escrita antes de
+publicar. Cierra invitando a la comunidad a mandar su version.
 
 ## Handoffs
 
