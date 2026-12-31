@@ -89,6 +89,35 @@ Un guion correcto pero plano no se entrega. Antes de mostrarlo, revisa:
 La evidencia se exige a promesas, cifras y datos. La escena y el personaje
 pueden ser inventados si no se presentan como testimonio.
 
+## Sostener la atencion
+
+El gancho abre; esto evita que se vayan antes de la oferta. Elige una ruta:
+
+| Ruta | Cuando | Como |
+|------|--------|------|
+| Pregunta abierta | Hay una respuesta que vale la espera (1 a 3 min) | Pregunta, pistas, intento fallido, respuesta, nueva pregunta |
+| Llamado directo | Se le habla a un solo grupo (menos de 60 s) | Nombra a la persona, di que es raro o nuevo, cierra con a quien mandarlo |
+
+Reglas de la pregunta abierta:
+
+- La primera pregunta va en los primeros 5 segundos.
+- Da pistas concretas antes de la respuesta. Ni tan vago que no se entienda,
+  ni tan completo que ya no haga falta ver.
+- Deja que alguien adivine y falle antes de revelar. Adivinar y saber que
+  fallaste sube la curiosidad (Loewenstein, 1994).
+- Al responder una pregunta, abre la siguiente. La ultima lleva a la oferta:
+  «¿y como se cual me toca a mi?».
+- La pregunta del gancho se responde completa dentro del video. Solo la
+  ultima, la personal, puede llevar a la oferta. Si el gancho no se responde,
+  es carnada y no pasa.
+
+Motivo para compartir: una emocion que activa (asombro, risa, ternura,
+indignacion) mueve mas que la tristeza (Berger y Milkman, 2012). Que quien lo
+manda quede bien: atento, divertido o bien informado.
+
+Frases que le quedan a cualquiera («eres sensible, pero fuerte») no cuentan
+como espejo. El espejo lleva una escena que otro grupo no reconoceria.
+
 ## ELF
 
 ELF define la accion primaria:

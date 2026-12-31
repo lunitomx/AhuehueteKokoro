@@ -59,6 +59,11 @@ y marca como supuesto lo que propongas tu.
 5. Tres ganchos escritos palabra por palabra, cada uno con una voz (ej.
    cuentacuentos, espejo familiar, juego) y un deseo de Reiss distintos.
    La persona elige uno o prueba los tres.
+6. Una ruta para sostener la atencion (ver «Sostener la atencion» en el
+   metodo): pregunta abierta o llamado directo. Escribe la pregunta y el
+   momento exacto en que se responde.
+7. El motivo para compartir: a quien se lo mandaria y que dice eso de quien
+   lo manda.
 
 ## Input minimo
 
@@ -151,6 +156,10 @@ Hook / Atencion (0-3 s):
 Algo que contar:
 {numero, signo, dias o dato; si es un hecho, con fuente}
 
+Pregunta abierta:
+{que queda sin responder, pistas en orden y segundo en que se responde;
+en llamado directo: «no aplica»}
+
 Interes:
 {espejo + historia + transicion}
 
@@ -162,6 +171,9 @@ Deseo:
 
 Accion:
 {CTA especifico segun ELF, con un gesto concreto}
+
+Compartir:
+{a quien se lo manda y por que}
 
 Ilustraciones:
 {nuevas para este guion, pensadas para animar}
