@@ -96,7 +96,7 @@ El gancho abre; esto evita que se vayan antes de la oferta. Elige una ruta:
 | Ruta | Cuando | Como |
 |------|--------|------|
 | Pregunta abierta | Hay una respuesta que vale la espera (60 s a 3 min) | Pregunta, pistas, intento fallido, respuesta, nueva pregunta |
-| Llamado directo | No hay nada que revelar; basta con que se reconozca (menos de 60 s) | Nombra a la persona, di que es raro o nuevo, cierra con a quien mandarlo |
+| Llamado directo | No hay nada que revelar; basta con que se reconozca (menos de 60 s) | Nombra a la persona, di que es raro o nuevo, cierra con la accion del ELF |
 
 Todo guion le habla a una sola persona. Lo que decide la ruta es si hay una
 respuesta que revelar, no el tamano del publico.

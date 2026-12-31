@@ -42,13 +42,15 @@ Si llegaste aqui sin que la persona pidiera un guion, pide permiso antes.
 - Evita que suene a venta: la oferta debe entrar como consecuencia natural de
   la tension, no como pitch.
 - Mantener AIDA + H.I.S.T.O.R.Y. como andamio interno; no etiquetar el output
-  final como si fuera clase teorica.
+  final como si fuera clase teorica. Los encabezados del formato base son solo
+  para revisar; en el texto hablado no se nombran.
 
 ## Antes de escribir — obligatorio
 
 No escribas el guion hasta tener estas piezas. Toma del contexto lo que exista
 y marca como supuesto lo que propongas tu. Un supuesto marcado no detiene el
-guion. Muestralas en «Antes del guion», arriba del guion base.
+guion. Muestralas en «Antes del guion», arriba del guion base; el motivo para
+compartir va en su campo «Compartir».
 
 1. Fuerzas: detonante, empuje, atraccion, inercia y friccion.
 2. Una emocion nombrada (ej. ternura, alivio, orgullo).
