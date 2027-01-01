@@ -14,8 +14,7 @@ el trigger event, el chismecito, el objetivo ELF y una conversacion simple con
 AIDA + H.I.S.T.O.R.Y. como estructura interna.
 
 Lee `kokoro-video-script-method.md` antes de escribir. Ese archivo contiene el
-metodo promovido desde `RAW-E48-017` y las reglas de voz para jovenes, papas,
-canales y placeholders.
+metodo y las reglas de voz para jovenes, papas, canales y placeholders.
 
 Usa este comando antes de `/kokoro-creative` y `/kokoro-ads` cuando el pedido
 sea video o cuando el creativo/copy depende de un guion que todavia no esta
@@ -23,13 +22,13 @@ validado.
 
 ## Antes de comenzar — Espera la invitación
 
-Antes de guiar, pide permiso y refleja el pedido:
+Invocar este comando ya es la invitacion: refleja el pedido y empieza, sin
+preguntar si arrancas.
 
-> "Veo que quieres crear un guion de video. Antes de escribirlo completo,
-> quiero encontrar contigo la conversacion correcta: para quien es, que esta
-> viviendo y que accion queremos abrir. ¿Me das tu invitacion para guiarlo?"
+> "Veo que quieres crear un guion de video. Primero encuentro la conversacion
+> correcta: para quien es, que esta viviendo y que accion queremos abrir."
 
-Si el usuario acepta, continua. Si no, escucha y refleja.
+Si llegaste aqui sin que la persona pidiera un guion, pide permiso antes.
 
 ## Reglas obligatorias
 
@@ -43,7 +42,31 @@ Si el usuario acepta, continua. Si no, escucha y refleja.
 - Evita que suene a venta: la oferta debe entrar como consecuencia natural de
   la tension, no como pitch.
 - Mantener AIDA + H.I.S.T.O.R.Y. como andamio interno; no etiquetar el output
-  final como si fuera clase teorica.
+  final como si fuera clase teorica. Los encabezados del formato base son solo
+  para revisar; en el texto hablado no se nombran.
+
+## Antes de escribir — obligatorio
+
+No escribas el guion hasta tener estas piezas. Toma del contexto lo que exista
+y marca como supuesto lo que propongas tu. Un supuesto marcado no detiene el
+guion. Muestralas en «Antes del guion», arriba del guion base; el motivo para
+compartir va en su campo «Compartir».
+
+1. Fuerzas: detonante, empuje, atraccion, inercia y friccion.
+2. Una emocion nombrada (ej. ternura, alivio, orgullo).
+3. Un personaje con una escena concreta.
+4. Raiz cultural, solo si la pieza es de temporada o tradicion: el origen,
+   verificado en la fuente original. Sin fuente, di «Sin confirmar» y no lo
+   afirmes en el guion.
+5. Tres ganchos escritos palabra por palabra, cada uno con una voz (ej.
+   cuentacuentos, espejo familiar, juego) y un deseo de Reiss distintos.
+   Escribe el guion con el mas fuerte y muestra los otros dos; la persona
+   elige uno o prueba los tres al aprobar.
+6. Una ruta para sostener la atencion (ver «Sostener la atencion» en el
+   metodo): pregunta abierta o llamado directo. Escribe la pregunta y el
+   momento exacto en que se responde.
+7. El motivo para compartir: a quien se lo mandaria y que dice eso de quien
+   lo manda.
 
 ## Input minimo
 
@@ -55,6 +78,7 @@ Edad:
 Quien habla:
 Canal:
 Modalidad:
+Duracion:
 Objetivo ELF:
 Trigger event:
 Dolor real:
@@ -62,9 +86,12 @@ Deseo real:
 Oferta:
 Resultado:
 Accion:
-Que NO debe sonar a venta:
+Que NO debe sonar a:
 Placeholders necesarios:
 ```
+
+Sin duracion pedida, usa 60 segundos y marcala como supuesto. Calcula 2.5
+palabras habladas por segundo para fijar los segundos y no pasarte.
 
 Si el usuario trae multiples ICPs, separa la salida por edad/canal antes de
 escribir.
@@ -101,7 +128,9 @@ Elige una accion primaria:
 - Lead: WhatsApp, formulario, diagnostico, registro.
 - Followers/Fans: seguir, entrar a comunidad o pedir mas contenido.
 
-El CTA debe obedecer a ese ELF. No uses CTA generico.
+El CTA debe obedecer a ese ELF. No uses CTA generico. En voz va una sola
+accion. Si no es compartir, el «mandaselo a...» va en el texto de la
+publicacion, no en el guion hablado.
 
 ### 4. Armar AIDA + H.I.S.T.O.R.Y.
 
@@ -121,6 +150,14 @@ No muestres la tabla en la salida salvo que el usuario pida la logica.
 Formato inicial:
 
 ```
+Antes del guion:
+- Fuerzas: {detonante, empuje, atraccion, inercia, friccion}
+- Emocion: {una}
+- Personaje y escena: {quien y donde}
+- Raiz cultural: {origen con fuente, o «no aplica»}
+- Ganchos: {tres, con su voz y su deseo; marca el usado}
+- Ruta y duracion: {pregunta abierta o llamado directo; segundos}
+
 Titulo interno: {nombre}
 
 Lectura estrategica:
@@ -130,21 +167,37 @@ Lectura estrategica:
 - ELF: {accion}
 - No debe sonar a: {riesgo}
 
-Hook / Atencion:
-{texto hablado breve}
+Hook / Atencion (0-3 s):
+{frase literal que interrumpe y donde la persona se reconoce}
+
+Algo que contar:
+{numero, plazo o dato que se dice en el guion; si es un hecho, con fuente}
+
+Pregunta abierta:
+{que queda sin responder, pistas en orden y segundo en que se responde;
+en llamado directo: «no aplica»}
 
 Interes:
 {espejo + historia + transicion}
+
+Inercia:
+{por que seguir igual tambien cuesta, sin culpar}
 
 Deseo:
 {oferta como consecuencia natural + resultado}
 
 Accion:
-{CTA especifico segun ELF}
+{CTA especifico segun ELF, con un gesto concreto}
+
+Compartir:
+{a quien se lo manda, por que, y si va en voz o en el texto}
+
+Ilustraciones:
+{2 o 3 ideas nuevas en una linea cada una, sin tomas ni edicion; si solo hay
+una persona a camara: «no aplica»}
 
 Placeholders abiertos:
-- [NOMBRE DEL EVENTO]
-- [AQUI INSERTAR TEMAS REALES]
+{solo los que faltan en este guion, ej. [NOMBRE], [FECHA], [TEMAS REALES]}
 ```
 
 ### 6. Pedir aprobacion antes de produccion
@@ -163,6 +216,13 @@ Solo despues de aprobacion, entrega:
 - CTA final.
 - Duracion sugerida.
 - Handoff a `/kokoro-creative` o `/kokoro-ads` si aplica.
+
+## Prueba de las tres voces
+
+Si se prueban los tres ganchos: un mensaje prellenado distinto por voz, mensajes
+recibidos en 7 dias como metrica y la regla de decision escrita antes de
+publicar. En la publicacion, no en el guion, invita a la comunidad a mandar su
+version.
 
 ## Handoffs
 
@@ -189,7 +249,7 @@ que no se guardo artefacto.
 
 - Voz Kokoro: espejo antes que consejo.
 - Vocabulario: inversion, creacion, invitado, elegir, compartir.
-- Si faltan datos, usa placeholders; no inventes nombres, temario ni detalles.
-- Mantener frontera privada/publica: este metodo viene de E48 y no se publica
-  fuera de la fuente privada sin `/kokoro-share-readiness`.
+- Si faltan datos del negocio, usa placeholders; no inventes nombres, temario,
+  cifras ni testimonios. La escena y el personaje si pueden ser inventados.
+- No copies aqui casos ni datos de invitados reales.
 - Responde en el idioma del usuario.

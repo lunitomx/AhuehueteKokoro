@@ -1,7 +1,6 @@
 # Metodo Kokoro para Guiones de Video
 
-> Fuente privada: `RAW-E48-017`, Virtu8s / Formula practica para guiones de
-> video. No publicar en `AhuehueteKokoro` sin curacion y share-readiness.
+> No agregues aqui casos ni datos de invitados reales.
 
 ## Principio
 
@@ -30,6 +29,7 @@ Edad:
 Quien habla:
 Canal:
 Modalidad: online / presencial / WhatsApp / diagnostico / evento
+Duracion:
 Objetivo ELF:
 Trigger event:
 Dolor real:
@@ -37,7 +37,7 @@ Deseo real:
 Oferta:
 Resultado:
 Accion:
-Que NO debe sonar a venta:
+Que NO debe sonar a:
 Placeholders necesarios:
 ```
 
@@ -74,6 +74,53 @@ Buenos chismecitos de referencia:
 - "Elegir carrera importa, pero aprender a decidir puede cambiar mas."
 - "En verano, tu hijo tiene mas tiempo libre. Que le esta dejando ese tiempo?"
 - "Ves potencial en tu hijo, pero sientes que el todavia no lo ve."
+
+## Emocion y gancho
+
+Un guion correcto pero plano no se entrega. Antes de mostrarlo, revisa:
+
+| Pieza | Falla | Pasa |
+|-------|-------|------|
+| Gancho (0-3 s) | «Descubre tu lectura anual.» | «Si conoces a alguien que hoy dijo que si a todo, abrazalo.» |
+| Emocion | No se puede nombrar | Nombrada y vivida por un personaje |
+| Cierre | «Ese borrador sigue ahi.» | «Puedes seguir bajando, o dar clic a este anuncio.» (pauta) / «Mandanos una sola palabra: "piedra".» (WhatsApp) |
+| Compartir | No hay a quien mandarlo | «Mandaselo a quien...», «abraza a tu...», humor cotidiano |
+
+La evidencia se exige a promesas, cifras y datos. La escena y el personaje
+pueden ser inventados si no se presentan como testimonio.
+
+## Sostener la atencion
+
+El gancho abre; esto evita que se vayan antes de la oferta. Elige una ruta:
+
+| Ruta | Cuando | Como |
+|------|--------|------|
+| Pregunta abierta | Hay una respuesta que vale la espera (60 s a 3 min) | Pregunta, pistas, intento fallido, respuesta, nueva pregunta |
+| Llamado directo | No hay nada que revelar; basta con que se reconozca (menos de 60 s) | Nombra a la persona, di que es raro o nuevo, cierra con la accion del ELF |
+
+Todo guion le habla a una sola persona. Lo que decide la ruta es si hay una
+respuesta que revelar, no el tamano del publico.
+
+Reglas de la pregunta abierta:
+
+- La primera pregunta va en los primeros 5 segundos: caben unas 12 palabras
+  entre gancho y pregunta. Pueden ser la misma frase.
+- Da pistas concretas antes de la respuesta. Ni tan vago que no se entienda,
+  ni tan completo que ya no haga falta ver.
+- Deja que alguien adivine y falle antes de revelar. Adivinar y saber que
+  fallaste sube la curiosidad (Loewenstein, 1994).
+- Al responder una pregunta, abre la siguiente. La ultima lleva a la oferta:
+  «¿y como se cual me toca a mi?».
+- La pregunta del gancho se responde completa dentro del video. Solo la
+  ultima, la personal, puede llevar a la oferta. Si el gancho no se responde,
+  es carnada y no pasa.
+
+Motivo para compartir: una emocion que activa (asombro, risa, ternura,
+indignacion) mueve mas que la tristeza (Berger y Milkman, 2012). Que quien lo
+manda quede bien: atento, divertido o bien informado.
+
+Frases que le quedan a cualquiera («eres sensible, pero fuerte») no cuentan
+como espejo. El espejo lleva una escena que otro grupo no reconoceria.
 
 ## ELF
 
@@ -137,26 +184,7 @@ salvo que el usuario pida el razonamiento.
 
 ## Output base
 
-```
-Titulo interno:
-
-Lectura estrategica:
-- ICP:
-- Trigger event:
-- Chismecito:
-- ELF:
-- No debe sonar a:
-
-Hook / Atencion:
-
-Interes:
-
-Deseo:
-
-Accion:
-
-Placeholders abiertos:
-```
+Usa el formato del paso 5 de `/kokoro-video-script`. Es la unica copia.
 
 ## Output de produccion
 

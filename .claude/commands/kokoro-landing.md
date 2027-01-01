@@ -17,7 +17,8 @@ La pregunta no es "carga rapido?" sino "la persona que llega, recorre un
 camino que la lleva de reconocerse a comprometerse?"
 
 Lee el archivo de conocimiento:
-- `kokoro-lean-landing.md` — Los 5 principios + 9 bloques + anti-patrones
+- `kokoro-lean-landing.md` — Los 5 principios + 9 bloques + anti-patrones +
+  revision PASTOR del relato (que letra falta y en que bloque se agrega)
 
 Lee tambien `.kokoro/memoria.md` cuando la landing venga de
 campana, Q&A, capsula o caso real. El corpus Tactiq 2025 mostro que la landing
@@ -320,6 +321,9 @@ Nota: ...
 
 ## Bloques Ausentes
 [lista priorizada de bloques faltantes con explicacion de impacto]
+
+## Relato (PASTOR)
+[que letras faltan y en que bloque se agregan; "completo" si no falta ninguna]
 
 ## Top 3 Acciones Inmediatas
 1. [amortiguar-pivotar-ofrecer]
